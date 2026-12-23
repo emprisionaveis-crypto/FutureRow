@@ -1,0 +1,14 @@
+*.log
+.DS_Store
+.env
+.env.*
+coverage/
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+*.egg-info/
+build/
+*.db
+*.sqlite*

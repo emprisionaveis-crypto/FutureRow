@@ -1,0 +1,9 @@
+{
+  "name": "Rename a document",
+  "setup": "CREATE TABLE docs(id INTEGER PRIMARY KEY, title TEXT NOT NULL); INSERT INTO docs VALUES(7,'Minutes'),(8,'Draft');",
+  "table": "docs",
+  "key": 7,
+  "write": "INSERT OR REPLACE INTO docs(id, title) VALUES(:id, :new)",
+  "params": {"id": 7, "new": "Final minutes"},
+  "expect": {"title": "Final minutes"}
+}
